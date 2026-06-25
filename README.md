@@ -1,1 +1,1 @@
-# 2026peverano
+# 2026 Probabilidad y Estadistica Curso de Verano
